@@ -1,0 +1,24 @@
+{
+  "name": "music-web",
+  "version": "1.0.0",
+  "description": "LoveFlow - Professional Music Streaming Platform",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sotu02S/MUSIC-WEB.git"
+  },
+  "keywords": ["music", "streaming", "player"],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sotu02S/MUSIC-WEB/issues"
+  },
+  "homepage": "https://github.com/sotu02S/MUSIC-WEB#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
